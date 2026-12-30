@@ -1,0 +1,31 @@
+ELISAPLANET 1.0 — Tu boda, organizada hasta el último detalle
+
+PONERLA EN MARCHA (una sola vez)
+1. Descomprime el ZIP.
+2. Sube TODO el contenido (con las carpetas js, fonts e icons) a un alojamiento con https:
+   por ejemplo Netlify Drop (app.netlify.com/drop) o GitHub Pages.
+   Usa una dirección distinta de la de Stupidfy.
+3. Envía el enlace al móvil.
+   - iPhone: ábrelo en Safari, Compartir > «Añadir a pantalla de inicio».
+   - Android: ábrelo en Chrome, menú > «Instalar aplicación».
+4. Abre ElisaPlanet desde su icono y rellena los datos de la boda.
+   En iPhone, el icono guarda sus datos aparte de Safari: rellénala desde el icono.
+
+LOS DATOS
+- Se guardan solos, únicamente en ese móvil. No hay cuentas ni sincronización entre móviles.
+- Configuración > Copia de seguridad > Guardar copia. Conviene hacerlo cada semana y
+  dejar el archivo en Archivos, iCloud, Drive o enviárselo por correo.
+- Para pasar todo a otro móvil: guarda la copia en uno y usa «Recuperar copia» en el otro.
+  Recuperar sustituye lo que haya; no mezcla los cambios de dos móviles.
+- Si cambias la dirección donde está alojada, haz copia antes y recupérala en la nueva.
+
+AVISOS
+- La app no envía notificaciones. Para que el móvil avise, usa
+  Calendario > «Pasar fechas al calendario del móvil».
+- El reparto de presupuesto, las tareas sugeridas, el cronograma y el plan B son
+  propuestas orientativas: revísalas. Los plazos legales y de la parroquia o el
+  Registro Civil hay que confirmarlos en el sitio donde se celebre la boda.
+
+PARA ACTUALIZARLA
+Sube los archivos nuevos a la misma dirección. Al abrirla aparecerá «Actualizar».
+Los datos se conservan.
