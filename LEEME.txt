@@ -1,0 +1,54 @@
+ELISAPLANET 2.0 — Cada celebración, organizada hasta el último detalle
+
+SI YA TENÍAS LA ANTERIOR PUBLICADA
+1. Antes de nada, haz una copia: Configuración > Copia de seguridad > Guardar copia.
+2. Sube todos estos archivos sueltos al MISMO repositorio de ElisaPlanet
+   («Add file > Upload files» > «Commit changes»). Sustituyen a los anteriores.
+3. Espera uno o dos minutos, abre la app y pulsa «Actualizar».
+   Si no aparece el aviso, ciérrala del todo y vuelve a abrirla.
+La boda que tenías sigue ahí, ahora dentro de «Mis eventos».
+
+SI LA PONES EN MARCHA POR PRIMERA VEZ
+1. Crea un repositorio NUEVO (por ejemplo «elisaplanet»). No uses el de Stupidfy:
+   los archivos se llaman igual y se sustituirían.
+2. Descomprime el ZIP y sube todos los archivos sueltos. No hay carpetas.
+3. Settings > Pages > Source: «Deploy from a branch», rama «main», carpeta «/ (root)», Save.
+4. La dirección aparece en esa misma pantalla:
+   https://TU-USUARIO.github.io/elisaplanet/
+
+INSTALARLA EN MÓVIL O TABLET
+- iPhone y iPad: abre el enlace en Safari, Compartir > «Añadir a pantalla de inicio».
+- Android: ábrelo en Chrome, menú > «Instalar aplicación».
+En iPhone y iPad el icono guarda sus datos aparte de Safari: trabaja siempre desde el icono.
+
+QUÉ HAY DE NUEVO
+- Tipos de evento: boda, comunión, bautizo, cumpleaños, aniversario, escapada en
+  grupo (varios días, con habitaciones) y otra celebración. Cada uno con sus
+  textos, categorías de gasto, tareas sugeridas y horario propuesto.
+- Mis eventos: varios a la vez, cada uno con sus invitados, gastos y fotos.
+- Tablet: menú lateral con todas las secciones y pantallas a dos columnas.
+- Chuches, regalos y actividades: kilos según los invitados, lista de la compra,
+  reparto de regalos, photocall y demás, todo sumando en el presupuesto.
+- El tipo de un evento se elige al crearlo y no se cambia después.
+
+ARCHIVOS DE EVENTOS (pasar de un aparato a otro)
+- Guardar uno: Mis eventos > botón de opciones del evento > «Guardar o enviar su archivo».
+- Guardar todos: Mis eventos > «Guardar una copia de todos».
+- Importar: Mis eventos > «Importar archivos». Puedes elegir varios a la vez.
+  Antes de guardar nada verás la lista y decides qué entra.
+- Si un evento ya lo tienes, puedes sustituirlo o guardarlo aparte como copia.
+  No se mezclan los cambios hechos en dos aparatos: se queda una versión u otra.
+- También sirven las copias hechas con la versión anterior.
+
+LOS DATOS
+- Se guardan solos, únicamente en ese aparato. No hay cuentas ni sincronización.
+- Haz una copia de todos cada semana y déjala en Archivos, iCloud, Drive o envíatela.
+- Si cambias la dirección donde está alojada, haz copia antes e impórtala en la nueva.
+- El archivo de un evento lleva teléfonos, alergias y contratos: envíalo solo a quien deba tenerlo.
+
+AVISOS
+- La app no envía notificaciones. Para que el móvil avise, usa
+  Calendario > «Pasar fechas al calendario del móvil».
+- El reparto de presupuesto, las tareas sugeridas, el horario y el plan B son
+  propuestas orientativas: revísalas. Los plazos legales y de la parroquia o el
+  Registro Civil hay que confirmarlos donde se celebre.

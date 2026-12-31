@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "ElisaPlanet – Centro de organización de eventos",
+  "short_name": "ElisaPlanet",
+  "description": "Cada celebración, organizada hasta el último detalle.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFCFD",
+  "theme_color": "#FFFCFD",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
